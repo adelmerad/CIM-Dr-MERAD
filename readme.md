@@ -106,6 +106,8 @@ sitemap.xml, robots.txt, CNAME
 - **Contenu interdit sur le site** : aucun prix (même « à partir de »), pas de « prise de rendez-vous » (tout se fait **sans rendez-vous**, sur ordonnance), pas de nom de concurrent, pas de photo de patient.
 - **Examens non réalisés** (à ne jamais présenter comme disponibles) : IRM, PET scan, scintigraphie, ostéodensitométrie (DMO), Fibroscan, télémétrie, coloscopie, doppler des artères rénales. Ne jamais proposer un autre examen à la place d'une IRM prescrite.
 - **Écho-doppler** : seul le doppler des membres inférieurs est présenté ; il se fait le samedi et le mardi, de préférence le matin.
+- **Note et nombre d'avis Google** (actuellement « 4,7 ★ · 60 avis Google », AR « 60 تقييم على Google ») : affichés à une trentaine d'endroits (badges, pied de bloc avis, FAQ). Les mettre à jour partout en une fois, en FR et en AR.
+- **Recrutement** : les candidatures se font par WhatsApp (05 52 05 50 77, lien `wa.me` avec message prérempli), pas par e-mail. Postes à temps partiel, quelques journées par semaine de 8h30 à 16h30.
 - **Ajout d'un article Conseils** : ajouter l'entrée en tête de `conseils/index.html` et `ar/conseils/index.html`, au `sitemap.xml` (FR et AR avec `hreflang`), un bloc « Autres conseils », un lien depuis la page d'examen concernée, puis soumettre les URL à IndexNow.
 - **Ajout d'une page** : l'ajouter au `sitemap.xml`, au pied de page de toutes les pages si besoin, et à la page 404 s'il s'agit d'un examen.
 - **Modification simultanée du HTML et de `js/script.js`** : publier d'abord le script (compatible avec l'ancien HTML), puis le HTML une dizaine de minutes plus tard, à cause du cache navigateur de GitHub Pages.
