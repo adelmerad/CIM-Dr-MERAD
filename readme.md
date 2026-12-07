@@ -20,9 +20,30 @@ Chaque page existe en français et en arabe (`/ar/…`, `lang="ar" dir="rtl"`), 
 | Panoramique dentaire | `/panoramique-dentaire/` | `/ar/panoramique-dentaire/` |
 | Cytoponction échoguidée | `/cytoponction/` | `/ar/cytoponction/` |
 | Le Dr MERAD | `/dr-merad/` | `/ar/dr-merad/` |
-| Recrutement | `/recrutement/` | `/ar/recrutement/` |
+| Recrutement manipulateur | `/recrutement/` | `/ar/recrutement/` |
+| Recrutement médecin radiologue | `/recrutement/radiologue/` | `/ar/recrutement/radiologue/` |
+| Conseils (rubrique) | `/conseils/` | `/ar/conseils/` |
 | Politique de confidentialité | `/confidentialite/` | `/ar/confidentialite/` |
 | Page d'erreur | `404.html` | (FR et AR sur la même page) |
+
+### Articles Conseils
+
+Rubrique `/conseils/` (FR) et `/ar/conseils/` (AR), du plus récent au plus ancien sur la page de rubrique :
+
+| Article | Chemin (`/conseils/…` et `/ar/conseils/…`) |
+|---|---|
+| Panoramique dentaire ou dentascanner : quelle différence ? | `panoramique-ou-dentascanner/` |
+| Écho-doppler : à quoi ça sert et comment ça se passe ? | `echo-doppler/` |
+| Comment se préparer à une radiographie ? | `preparer-sa-radiographie/` |
+| Comment lire son compte rendu de radiologie ? | `comprendre-compte-rendu/` |
+| Les rayons X sont-ils dangereux ? | `rayons-x-dangereux/` |
+| Scanner, écho, radio : faut-il une ordonnance ? | `ordonnance-examen-imagerie/` |
+| Coloscanner ou coloscopie : quelle différence ? | `coloscanner-coloscopie/` |
+| Mammographie : à quel âge et tous les combien ? | `mammographie-age-frequence/` |
+| Comment se préparer à son scanner ? | `preparer-son-scanner/` |
+| Scanner, IRM, échographie, radio : quelle différence ? | `scanner-irm-echographie/` |
+
+Chaque article a un bloc « Autres conseils » (3 articles liés) avant l'appel à l'action. Les pages d'examen ont un bloc « À lire aussi » vers les articles correspondants, et l'accueil un bloc « Nos conseils avant votre examen ».
 
 ## Fonctionnalités
 
@@ -49,10 +70,12 @@ Chaque page existe en français et en arabe (`/ar/…`, `lang="ar" dir="rtl"`), 
 - `title` et `meta description` propres à chaque page, avec la localisation (Birtouta)
 - Un seul `h1` par page
 - `canonical`, `hreflang` FR/AR/x-default
-- Données structurées JSON-LD : `MedicalClinic`, `FAQPage`, `MedicalWebPage`, `BreadcrumbList`, `JobPosting`, `Physician`
+- Données structurées JSON-LD : `MedicalClinic`, `FAQPage`, `MedicalWebPage`, `BreadcrumbList`, `JobPosting` (manipulateur et radiologue, `hiringOrganization` en `Organization`), `Physician`, `Article` et `CollectionPage` (Conseils)
+- Titres de 65 caractères maximum et descriptions de 160 caractères maximum
 - Open Graph et Twitter Cards, avec une image de partage 1200×630 par page (`assets/og-*.jpg`)
 - `sitemap.xml` (toutes les pages FR et AR) et `robots.txt`
 - Google Analytics (GA4)
+- IndexNow : fichier de clé `86ce9c68f21e5860a411cd5740267761.txt` à la racine ; après chaque nouvelle page ou modification importante, soumettre les URL à `https://api.indexnow.org/indexnow` (réponse 200 ou 202 = acceptée)
 
 ## Structure
 
@@ -62,7 +85,9 @@ ar/index.html               accueil AR
 <examen>/index.html         pages d'examen FR (scanner, echographie, radiologie,
                             mammographie, panoramique-dentaire, cytoponction)
 ar/<examen>/index.html      pages d'examen AR
-dr-merad/, recrutement/, confidentialite/   pages annexes (FR, et AR sous ar/)
+dr-merad/, recrutement/ (+ radiologue/), confidentialite/   pages annexes (FR, et AR sous ar/)
+conseils/<article>/index.html   articles Conseils FR (AR sous ar/conseils/)
+86ce9c68f21e5860a411cd5740267761.txt   clé IndexNow
 404.html                    page d'erreur personnalisée
 css/style.css               styles partagés FR/AR (RTL inclus)
 js/script.js                menu burger, accordéons FAQ, formulaire WhatsApp,
@@ -78,6 +103,10 @@ sitemap.xml, robots.txt, CNAME
 - **Images** : chaque photo existe en `.jpg` et en `.webp`, insérée avec `<picture><source type="image/webp">…<img src="….jpg"></picture>`. Les images de partage `og-*.jpg` restent en JPEG.
 - **Pages arabes** : les numéros de téléphone visibles sont entourés de `<span dir="ltr">` pour s'afficher dans le bon ordre.
 - **Liens d'appel** au format international : `tel:+21321002273`, `tel:+213552055077`.
+- **Contenu interdit sur le site** : aucun prix (même « à partir de »), pas de « prise de rendez-vous » (tout se fait **sans rendez-vous**, sur ordonnance), pas de nom de concurrent, pas de photo de patient.
+- **Examens non réalisés** (à ne jamais présenter comme disponibles) : IRM, PET scan, scintigraphie, ostéodensitométrie (DMO), Fibroscan, télémétrie, coloscopie, doppler des artères rénales. Ne jamais proposer un autre examen à la place d'une IRM prescrite.
+- **Écho-doppler** : seul le doppler des membres inférieurs est présenté ; il se fait le samedi et le mardi, de préférence le matin.
+- **Ajout d'un article Conseils** : ajouter l'entrée en tête de `conseils/index.html` et `ar/conseils/index.html`, au `sitemap.xml` (FR et AR avec `hreflang`), un bloc « Autres conseils », un lien depuis la page d'examen concernée, puis soumettre les URL à IndexNow.
 - **Ajout d'une page** : l'ajouter au `sitemap.xml`, au pied de page de toutes les pages si besoin, et à la page 404 s'il s'agit d'un examen.
 - **Modification simultanée du HTML et de `js/script.js`** : publier d'abord le script (compatible avec l'ancien HTML), puis le HTML une dizaine de minutes plus tard, à cause du cache navigateur de GitHub Pages.
 
