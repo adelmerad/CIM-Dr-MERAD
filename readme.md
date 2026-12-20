@@ -104,7 +104,7 @@ sitemap.xml, robots.txt, CNAME
 - **Pages arabes** : les numéros de téléphone visibles sont entourés de `<span dir="ltr">` pour s'afficher dans le bon ordre.
 - **Liens d'appel** au format international : `tel:+21321002273`, `tel:+213552055077`.
 - **Contenu interdit sur le site** : aucun prix (même « à partir de »), pas de « prise de rendez-vous » (tout se fait **sans rendez-vous**, sur ordonnance), pas de nom de concurrent, pas de photo de patient.
-- **Examens non réalisés** (à ne jamais présenter comme disponibles) : IRM, PET scan, scintigraphie, ostéodensitométrie (DMO), Fibroscan, télémétrie, coloscopie, doppler des artères rénales. Ne jamais proposer un autre examen à la place d'une IRM prescrite.
+- **Examens non réalisés** (à ne jamais présenter comme disponibles) : IRM, PET scan, scintigraphie, ostéodensitométrie (DMO), Fibroscan, télémétrie, coloscopie, coroscanner, hystérosalpingographie (HSG, pour l'instant), biopsies (seule la cytoponction échoguidée est faite), artériographie, EEG, anesthésie générale. Doppler : membres inférieurs uniquement (pas de doppler des membres supérieurs, des artères rénales ni pénien). Ne jamais proposer un autre examen à la place d'une IRM prescrite.
 - **Écho-doppler** : seul le doppler des membres inférieurs est présenté ; il se fait le samedi et le mardi, de préférence le matin.
 - **Note et nombre d'avis Google** (actuellement « 4,7 ★ · 63 avis Google », AR « 63 تقييم على Google ») : affichés à une trentaine d'endroits (badges, pied de bloc avis, FAQ). Les mettre à jour partout en une fois, en FR et en AR.
 - **Recrutement** : les candidatures se font par WhatsApp (05 52 05 50 77, lien `wa.me` avec message prérempli), pas par e-mail. Postes à temps partiel, quelques journées par semaine de 8h30 à 16h30.
