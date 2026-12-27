@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cimdrmerad.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cimdrmerad.com/" />
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://cimdrmerad.com/recrutement/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cimdrmerad.com/recrutement/" />
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://cimdrmerad.com/ar/recrutement/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cimdrmerad.com/recrutement/" />
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://cimdrmerad.com/recrutement/radiologue/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cimdrmerad.com/recrutement/radiologue/" />
@@ -371,7 +371,7 @@
   </url>
   <url>
     <loc>https://cimdrmerad.com/ar/recrutement/radiologue/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cimdrmerad.com/recrutement/radiologue/" />
